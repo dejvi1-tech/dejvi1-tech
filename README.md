@@ -77,6 +77,23 @@ I'm a Frontend and iOS developer building clean, performant apps for web and mob
 
 ---
 
+## Education
+
+- **B.Sc. Information Technology** — Aleksandër Xhuvani University (2017–2020) — recognized as equivalent in Germany (KMK)
+- **M.Sc. Information Technology** — Aleksandër Xhuvani University (2020–2022)
+
+## 📜 Certifications
+
+- Full-Stack Developer — Software Development Academy (2022–2023)
+- Meta Front-End Developer — Coursera (2023–2024)
+- JavaScript Foundations — Mozilla (MDN), 2025
+
+## 🌍 Languages
+
+English (B2) · German (A2, actively improving) · Albanian (Native)
+
+---
+
 ## GitHub Stats
 
 <p align="center">
